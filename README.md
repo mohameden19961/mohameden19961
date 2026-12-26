@@ -23,6 +23,8 @@
   </a>
 </p>
 
+<p><strong>Portfolio: <a href="https://abdy-mohameden.vercel.app/">Abdy Mohameden, full-stack developer and UX/UI designer</a></strong></p>
+
 </div>
 
 ---

@@ -33,11 +33,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at **SUPNUM Mauritania** (Web & Multimedia Development), actively looking for my first internship as a web or fullstack developer. I've gone from writing my first PHP script to shipping REST APIs, full-stack web apps with React and Next.js, and real-time detection systems — and I'm not slowing down.
+I'm a third-year Web & Multimedia Development student at SUPNUM, Mauritania. After an internship at the Agence Numérique de l'État (AN-ETAT), I'm looking for a final-year internship from February to July 2027 as a full-stack developer. I build REST APIs, full-stack web apps with React and Next.js, and real-time detection systems.
 
 My approach to code is simple: **write it clean, make it work, make it last.** I'm driven by curiosity and the conviction that every project, even a small one, is an opportunity to do something well.
 
-> Currently open to **internships and junior developer opportunities** — remote or on-site.
+> Open to final-year internships, February to July 2027, remote or on-site.
 > 📧 [abdymohameden439@gmail.com](mailto:abdymohameden439@gmail.com)
 
 ---
